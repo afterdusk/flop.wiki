@@ -15,7 +15,7 @@
 - The user interface of which flop was built upon
 
 [bignumber.js Docs](https://mikemcl.github.io/bignumber.js)
-- bignumber.js powers the flop's conversion routines
+- bignumber.js powers flop's conversion routines
 
 [IEEE 754 (Wikipedia)](https://en.wikipedia.org/wiki/IEEE_754)
 - Number one reference for rounding behaviour, special numbers and everything else
